@@ -22,7 +22,7 @@
           cargoLock = {
             lockFile = ./Cargo.lock;
             outputHashes = {
-              "reader-0.1.0" = "sha256-LzFq0lO92Rac3o0F8KgNOpn/3vDpEHFI7p1Dc24DOrw=";
+              "reader-0.1.0" = "sha256-uHP009FnYgTIMsgWRSqbWfKdNoSJe/ou/3rB0TXk2PU=";
             };
           };
 
