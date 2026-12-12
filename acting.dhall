@@ -19,7 +19,5 @@ in  { ceilings =
       , observes = 0
       , observer_checks = 0
       }
-    , subjects =
-      [ subject "scripts/setup-hooks.sh" Class.OutOfScope ""
-      ]
+    , subjects = [ subject "scripts/setup-hooks.sh" Class.OutOfScope "" ]
     }
